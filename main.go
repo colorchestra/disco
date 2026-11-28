@@ -60,7 +60,7 @@ func check(e error) {
 func runContainer(image string, name string, network bool, mountdir string) int {
 	var networkMode string
 	if network {
-		networkMode = "slirp4netns"
+		networkMode = "pasta"
 	} else {
 		networkMode = "none"
 	}
